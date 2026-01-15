@@ -1,7 +1,7 @@
 /******************************************************************************
- * Họ và tên: [ĐIỀN TÊN TẠI ĐÂY]
- * MSSV:      [ĐIỀN MSSV TẠI ĐÂY]
- * Lớp:       [ĐIỀN LỚP TẠI ĐÂY]
+ * Họ và tên: [Trương Đức Vũ]
+ * MSSV:      [PS49243]
+ * Lớp:       [COM108]
  *****************************************************************************/
 
 // BÀI 3: XÂY DỰNG CHƯƠNG TRÌNH TÍNH CHU VI DIỆN TÍCH HÌNH TRÒN 
@@ -11,14 +11,16 @@
 #include <stdio.h>
 
 int main(){
-    // Khai báo biến
-
-    // Nhập dữ liệu
-
-
-    // Xử lý, tính toán
-
-    // Hiển thị kết quả
+    int bankinh;
+ int chuvi;
+ int dientich;
+ printf("bankinh:");
+ scanf("%d", &bankinh);
+ dientich= bankinh * bankinh * 3,14;
+ chuvi= bankinh * 2 * 3.14 ;
+ printf("Dien tich la: %d\n", dientich);
+ printf("Chuvi la: %d\n", chuvi);
+ return 0;
 
 
 }
