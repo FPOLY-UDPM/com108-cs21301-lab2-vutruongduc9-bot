@@ -11,16 +11,16 @@
 #include <stdio.h>
 
 int main(){
-    int bankinh;
- int chuvi;
- int dientich;
- printf("bankinh:");
- scanf("%d", &bankinh);
- dientich= bankinh * bankinh * 3,14;
- chuvi= bankinh * 2 * 3.14 ;
- printf("Dien tich la: %d\n", dientich);
- printf("Chuvi la: %d\n", chuvi);
- return 0;
+
+    float r, chuvi, dientich;
+    float PI = 3.14;
+    printf("Ban kinh hinh tron: ");
+    scanf("%f", &r);
+    chuvi = 2 * PI * r;
+    dientich = PI * r * r;
+    printf("chu vi hinh tron: %.2f\n", chuvi);
+    printf("dien tich hinh tron: %.2f\n", dientich);
+    return 0;
 
 
 }
