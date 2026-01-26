@@ -1,0 +1,17 @@
+#include <stdio.h>
+int main(){
+    printf("Nhập số bị chia :");
+   scanf("%f",%Sobichia); 
+    printf("Nhập số chia :");
+    scanf("%f",%sochia)
+    if(Sochia == 0);
+    {
+        printf("Phép tinh như cục cứt í");  
+    }
+else
+    {
+        Thuong = Sobichia / Sochia;
+        printf("Kết quả của %.2f/%.2f = %.2f",Sobichia,Sochia,Thuong);
+    }
+    return 0;
+} 

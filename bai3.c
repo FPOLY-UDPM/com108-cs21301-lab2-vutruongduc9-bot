@@ -1,7 +1,7 @@
 /******************************************************************************
- * Họ và tên: [ĐIỀN TÊN TẠI ĐÂY]
- * MSSV:      [ĐIỀN MSSV TẠI ĐÂY]
- * Lớp:       [ĐIỀN LỚP TẠI ĐÂY]
+ * Họ và tên: [Trương Đức Vũ]
+ * MSSV:      [PS49243]
+ * Lớp:       [COM108]
  *****************************************************************************/
 
 // BÀI 3: XÂY DỰNG CHƯƠNG TRÌNH TÍNH CHU VI DIỆN TÍCH HÌNH TRÒN 
@@ -11,14 +11,16 @@
 #include <stdio.h>
 
 int main(){
-    // Khai báo biến
 
-    // Nhập dữ liệu
-
-
-    // Xử lý, tính toán
-
-    // Hiển thị kết quả
+    float r, chuvi, dientich;
+    float PI = 3.14;
+    printf("Ban kinh hinh tron: ");
+    scanf("%f", &r);
+    chuvi = 2 * PI * r;
+    dientich = PI * r * r;
+    printf("chu vi hinh tron: %.2f\n", chuvi);
+    printf("dien tich hinh tron: %.2f\n", dientich);
+    return 0;
 
 
 }
